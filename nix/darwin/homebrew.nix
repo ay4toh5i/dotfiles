@@ -11,6 +11,7 @@
 
     taps = [
       "homebrew/bundle"
+      "largemodgames/spotatui"
       "sanemat/font"
       {
         name = "arto-app/tap";
@@ -27,6 +28,7 @@
       "duckdb"
       "herdr"
       "ollama"
+      "largemodgames/spotatui/spotatui"
     ];
 
     casks = [
@@ -57,6 +59,7 @@
       "spotify"
       "tableplus"
       "thaw@beta"
+      "tinycast"
       "yksr-melt/Meltype/meltype"
       "zoom"
     ];
