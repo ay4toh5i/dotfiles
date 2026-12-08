@@ -47,6 +47,17 @@ tasks:
     cmds:
       - nh clean user --keep-since {{.KEEP_SINCE | shellQuote}} --keep {{.KEEP | shellQuote}} --no-gcroots --no-direnv {{.CLI_ARGS}}
 
+  net:check:
+    desc: Diagnose network connectivity layer by layer (e.g. no internet after waking from sleep)
+    cmds:
+      - ./scripts/net-healthcheck.sh {{.CLI_ARGS}}
+
+  net:fix:
+    desc: Diagnose network connectivity, then try recovery steps (DNS flush, DHCP renew, Wi-Fi toggle)
+    interactive: true
+    cmds:
+      - ./scripts/net-healthcheck.sh --fix {{.CLI_ARGS}}
+
   nix:_nh:
     internal: true
     requires:
