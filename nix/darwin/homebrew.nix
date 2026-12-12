@@ -34,7 +34,6 @@
     casks = [
       "alt-tab"
       "android-studio"
-      "arc"
       "arto"
       "chatgpt"
       "cleanshot"
@@ -51,6 +50,7 @@
       "homerow"
       "karabiner-elements"
       "keycastr"
+      "ladybird"
       "macskk"
       "postman"
       "raycast"
@@ -59,6 +59,7 @@
       "spotify"
       "tableplus"
       "thaw@beta"
+      "thebrowsercompany-dia"
       "tinycast"
       "yksr-melt/Meltype/meltype"
       "zoom"
