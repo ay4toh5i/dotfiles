@@ -2,8 +2,9 @@
 {
   nixpkgs.hostPlatform = "aarch64-darwin";
 
-  # Keep TLS packages current without moving the rest of the system to master.
   nixpkgs.overlays = [
+    (import ../overlays/markraft.nix)
+    # Keep TLS packages current without moving the rest of the system to master.
     (final: _:
       let
         tls = inputs.nixpkgs-tls.legacyPackages.${final.stdenv.hostPlatform.system};
@@ -16,6 +17,7 @@
   environment.systemPackages = [
     pkgs.curl
     pkgs.cacert
+    pkgs.markraft
   ];
   environment.variables.CURL_CA_BUNDLE = "/etc/ssl/certs/ca-certificates.crt";
 
