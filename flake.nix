@@ -24,11 +24,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     flake-utils.url = "github:numtide/flake-utils";
-    mise = {
-      url = "github:jdx/mise";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.flake-utils.follows = "flake-utils";
-    };
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
     agent-skills.url = "github:Kyure-A/agent-skills-nix";
     anthropic-skills = {

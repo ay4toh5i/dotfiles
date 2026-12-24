@@ -29,6 +29,7 @@
       "herdr"
       "ollama"
       "largemodgames/spotatui/spotatui"
+      "mise"
     ];
 
     casks = [

@@ -27,6 +27,7 @@
 
     packages = with pkgs; [
       alacritty
+      aqua # https://aquaproj.github.io (coexists with mise; PATH order is set in .zshrc)
       ast-grep
       bat
       bottom
@@ -60,15 +61,6 @@
       k6
       macism
       mado
-      (inputs.mise.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs (old: {
-        # The cargo setup hook requires system libraries for aws-lc-sys and zstd-sys.
-        buildInputs = (old.buildInputs or [ ]) ++ [
-          pkgs.aws-lc
-          pkgs.zstd
-        ];
-        # The upstream macOS process-list test needs ps in the build sandbox.
-        nativeCheckInputs = (old.nativeCheckInputs or [ ]) ++ [ pkgs.darwin.ps ];
-      }))
       miller
       navi # https://github.com/denisidoro/navi#cheatsheet-syntax
       nh
