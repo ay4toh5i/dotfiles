@@ -59,7 +59,7 @@
       "secretive"
       "spotify"
       "tableplus"
-      "thaw@beta"
+      "thaw"
       "thebrowsercompany-dia"
       "tinycast"
       "yksr-melt/Meltype/meltype"
