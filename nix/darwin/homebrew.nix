@@ -11,6 +11,7 @@
 
     taps = [
       "homebrew/bundle"
+      "hiro-o918/tap"
       "largemodgames/spotatui"
       "sanemat/font"
       {
@@ -27,6 +28,7 @@
       "crit"
       "duckdb"
       "herdr"
+      "hiro-o918/tap/rinkaku"
       "ollama"
       "largemodgames/spotatui/spotatui"
       "mise"
