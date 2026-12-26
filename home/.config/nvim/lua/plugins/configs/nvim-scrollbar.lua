@@ -3,6 +3,7 @@ return {
   event = "VeryLazy",
   config = function()
     require('scrollbar').setup({
+      exclude = { filetypes = { NvimTree = true } },
       providers = {
         gitsigns = true,
       },
