@@ -13,14 +13,18 @@
       "homebrew/bundle"
       "hiro-o918/tap"
       "largemodgames/spotatui"
-      "sanemat/font"
+      {
+        name = "sanemat/font";
+        trusted = true;
+      }
       {
         name = "arto-app/tap";
         trusted = true;
       }
       {
-        name = "yksr-melt/Meltype";
+        name = "yksr-melt/meltype";
         clone_target = "https://github.com/yksr-melt/Meltype.git";
+        trusted = true;
       }
     ];
 
@@ -61,10 +65,10 @@
       "secretive"
       "spotify"
       "tableplus"
-      "thaw"
+      "thaw@beta"
       "thebrowsercompany-dia"
       "tinycast"
-      "yksr-melt/Meltype/meltype"
+      "yksr-melt/meltype/meltype"
       "zoom"
     ];
   };
