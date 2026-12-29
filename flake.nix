@@ -152,6 +152,7 @@
           specialArgs = { inherit inputs; };
           modules = [
             ./nix/darwin
+            ./nix/darwin/personal.nix
             {
               system.primaryUser = "ayato";
               services.openssh.enable = true;
