@@ -76,6 +76,7 @@
       onefetch
       pinentry_mac
       postgresql
+      python3Packages.huggingface-hub
       qmk
       ripgrep
       rustup
