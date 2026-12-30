@@ -18,6 +18,7 @@
     overlays = [
       inputs.neovim-nightly-overlay.overlays.default
       (import ../overlays/macism.nix)
+      (import ../overlays/muse-inference.nix)
     ];
   };
 
@@ -59,9 +60,11 @@
       jnv
       jq
       k6
+      llama-cpp
       macism
       mado
       miller
+      muse-inference
       navi # https://github.com/denisidoro/navi#cheatsheet-syntax
       nh
       nkf
