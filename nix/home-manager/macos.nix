@@ -20,6 +20,7 @@
       (import ../overlays/macism.nix)
       (import ../overlays/libftdi.nix)
       (import ../overlays/muse-inference.nix)
+      (import ../overlays/wezterm.nix)
     ];
   };
 
