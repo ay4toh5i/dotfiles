@@ -18,6 +18,7 @@
     overlays = [
       inputs.neovim-nightly-overlay.overlays.default
       (import ../overlays/macism.nix)
+      (import ../overlays/libftdi.nix)
       (import ../overlays/muse-inference.nix)
     ];
   };
